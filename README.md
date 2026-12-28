@@ -47,7 +47,7 @@ ao longo de cada etapa.
 
 ### Build in Public — DevLog #02
 
-![FinControl DevLog 02](docs/images/Capa gerada do DevLog #02)
+![FinControl DevLog 02](docs/images/Capa_DevLog_2.png)
 
 **Da estrutura à interface.**
 
