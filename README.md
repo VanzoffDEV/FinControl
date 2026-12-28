@@ -22,6 +22,39 @@ Seu desenvolvimento segue a proposta Build in Public,
 compartilhando publicamente os avanços, desafios e aprendizados
 ao longo de cada etapa.
 
+
+## 🖥️ Preview da aplicação
+
+> Interface em desenvolvimento — Etapa de arquitetura front-end,
+> componentização, navegação e responsividade.
+
+### Versão Desktop
+
+![FinControl Desktop](docs/images/desktop.webp)
+
+### Versão Mobile
+
+<p align="center">
+  <img src="docs/images/mobile-closed.webp" width="280" alt="Menu mobile fechado" />
+  <img src="docs/images/mobile-open.webp" width="280" alt="Menu mobile aberto" />
+</p>
+
+### Arquitetura Front-end
+
+<p align="center">
+  <img src="docs/images/architecture.webp" width="300" alt="Estrutura do projeto FinControl" />
+</p>
+
+### Build in Public — DevLog #02
+
+![FinControl DevLog 02](docs/images/devlog-02.png)
+
+**Da estrutura à interface.**
+
+Construindo a base de uma aplicação Full Stack com foco
+em organização, componentização e responsividade.
+
+
 ## 🎯 Objetivos
 
 - Facilitar o gerenciamento das finanças pessoais.
